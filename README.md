@@ -309,7 +309,7 @@ node examples/node/report.mjs   # after generating pkg/ as above
 
 ## License
 
-Free for evaluation and testing only. See [LICENSE](LICENSE). Any other use requires a written
-license from Between Bytes Software.
+MIT License. See [LICENSE](LICENSE). The WebAssembly module it loads (`bytereport_wasm_bg.wasm`,
+the ByteReport engine) is covered by its own license; see [LICENSE-ENGINE.txt](LICENSE-ENGINE.txt).
 
 Third-party notice: the module embeds the Liberation Sans font (SIL Open Font License 1.1, `bytereport_engine/src/export/fonts/OFL.txt`).
